@@ -15,7 +15,7 @@ minimum_release_age = "3d"
 node = "26"
 
 # Rust
-rust = { version = "1.99.1", profile = "minimal", components = "rustfmt,clippy,llvm-tools" }
+rust = { version = "1.100.1", profile = "minimal", components = "rustfmt,clippy,llvm-tools" }
 
 # Database
 atlas = "1.4.0"
