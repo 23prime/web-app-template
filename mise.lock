@@ -83,9 +83,9 @@ url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/
 provenance = "cosign"
 
 [[tools."cargo:cargo-llvm-cov"]]
-version = "0.9.3"
+version = "0.9.4"
 backend = "cargo:cargo-llvm-cov"
-specifiers = ["0.9.3"]
+specifiers = ["0.9.4"]
 
 [[tools."cargo:cargo-mutants"]]
 version = "27.1.0"
