@@ -1,4 +1,5 @@
 name: Check mise lock
+# trigger lock check
 
 # Note:
 # Renovate's mise manager can update mise.lock itself, but doing so runs `mise lock`,
