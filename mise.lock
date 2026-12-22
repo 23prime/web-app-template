@@ -102,50 +102,50 @@ specifiers = ["10"]
 repository = "github.com/streetsidesoftware/cspell"
 
 [[tools."github:k1LoW/runn"]]
-version = "1.11.2"
+version = "1.12.0"
 backend = "github:k1LoW/runn"
-specifiers = ["v1.11.2"]
+specifiers = ["v1.12.0"]
 
 [tools."github:k1LoW/runn"."platforms.linux-arm64"]
-checksum = "sha256:b914afbf9dd7f3658d05bf90d4411ed24c7c84ccd599340031e09a47a41e3b29"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651137"
+checksum = "sha256:fdd65e5fe0ae184e7ddff436ebd47eb317d93eccea4c36e5f8badfe735753be1"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116929"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.linux-arm64-musl"]
-checksum = "sha256:b914afbf9dd7f3658d05bf90d4411ed24c7c84ccd599340031e09a47a41e3b29"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651137"
+checksum = "sha256:fdd65e5fe0ae184e7ddff436ebd47eb317d93eccea4c36e5f8badfe735753be1"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116929"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.linux-x64"]
-checksum = "sha256:4e6cedd536511a40e1fcb51895a23ab814a7173fc3cd909aeff9cb7fd8dc22e0"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651135"
+checksum = "sha256:953eb87d78d149ae89233842f5e16d7430781db784f763c48890ecef6f331f22"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116960"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.linux-x64-musl"]
-checksum = "sha256:4e6cedd536511a40e1fcb51895a23ab814a7173fc3cd909aeff9cb7fd8dc22e0"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651135"
+checksum = "sha256:953eb87d78d149ae89233842f5e16d7430781db784f763c48890ecef6f331f22"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116960"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.macos-arm64"]
-checksum = "sha256:066f4d8486f583bafcc1409dba0e6fe2d09181ae39cc3c7580420d0d63a90e2c"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_darwin_arm64.zip"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651052"
+checksum = "sha256:ad17d221ca24a47d3bc07a1dec552dab19c8da07a466633cbe292756bed15b43"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_darwin_arm64.zip"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116787"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.macos-x64"]
-checksum = "sha256:39ab27a082661a09a8e3d45758921ee35f14bfd45e502a9612864819267e1ec1"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_darwin_amd64.zip"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651038"
+checksum = "sha256:81055331a4b5db99f98ab81fd709d77e956869cffc866cb25a5bc90b65720754"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_darwin_amd64.zip"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116780"
 provenance = "github-attestations"
 
 [tools."github:k1LoW/runn"."platforms.windows-x64"]
-checksum = "sha256:301ad773ba2827fee718b3f8985fe850c4f22c4352069b6c9bca6b2fa3fb4276"
-url = "https://github.com/k1LoW/runn/releases/download/v1.11.2/runn_v1.11.2_windows_amd64.tar.gz"
-url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/761651044"
+checksum = "sha256:d1ea8bbb83412b38a03990803d6dac92f1ded7eb59bb3561b2e0dcb6964c3955"
+url = "https://github.com/k1LoW/runn/releases/download/v1.12.0/runn_v1.12.0_windows_amd64.tar.gz"
+url_api = "https://api.github.com/repos/k1LoW/runn/releases/assets/888116785"
 provenance = "github-attestations"
 
 [[tools."github:quarylabs/sqruff"]]
