@@ -19,7 +19,7 @@ rust = { version = "1.100.1", profile = "minimal", components = "rustfmt,clippy,
 
 # Database
 atlas = "1.4.0"
-"github:quarylabs/sqruff" = "v0.44.0"
+"github:quarylabs/sqruff" = "v0.45.0"
 
 # Testing
 "github:k1LoW/runn" = "v1.12.0"
