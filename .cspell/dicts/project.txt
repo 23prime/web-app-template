@@ -28,3 +28,4 @@ rustflags
 unviable
 esac
 Swatinem
+textconv
